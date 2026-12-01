@@ -4,7 +4,3 @@
 
 PRODUCT_SOONG_NAMESPACES += \
     vendor/samsung/universal7870-common/sensors
-
-
-PRODUCT_PACKAGES += \
-    libsensorlistener
